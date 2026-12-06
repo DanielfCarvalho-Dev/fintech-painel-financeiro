@@ -64,7 +64,7 @@
             </div>
             <section class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-7 mt-8">
                 <div
-                    class="bg-linear-to-br from-green-950/50 to-slate-800 to-80% border border-green-400/30 rounded-2xl p-6 ">
+                    class="bg-linear-to-br from-green-950/50 to-slate-800 to-80% border border-green-400/30 rounded-2xl p-6 relative overflow-hidden ">
                     <p class="text-xs uppercase tracking-wider  text-slate-400 pb-6 flex items-center gap-2"><img
                             src="./images/dollar-sign.svg" alt="" class="size-5">Resultado líquido da semana</p>
                     <p class="text-3xl sm:text-5xl font-bold text-green-400 whitespace-nowrap"> + R$ 3.500,00</p>
@@ -73,10 +73,11 @@
                         <img src="./images/arrow-up-right.svg" alt="" class="size-5">LUCRO NO PERÍODO
                     </p>
                     <p class="text-sm text-slate-400 font-light mt-2">Receita menos custos e despesas</p>
+                    <img src="./images/trend-up.svg" alt="" class="absolute bottom-4 right-4 size-40 opacity-10 pointer-events-none hidden md:block">
                 </div>
 
                 <div
-                    class=" xl:col-span-2  bg-slate-800 border border-slate-700 rounded-2xl p-6">
+                    class=" xl:col-span-2  bg-linear-to-br from-slate-900 to-slate-800 to 70% border-slate-700 rounded-2xl p-6">
                     <div class="flex flex-wrap justify-between items-start gap-3">
                     <div>
                         <p class="text-xs uppercase tracking-wider text-slate-400  flex items-center gap-2">Evolução do
@@ -87,7 +88,25 @@
                             class="text-xs whitespace-nowrap px-3 py-1 text-slate-400 border border-slate-700 w-fit rounded-full">
                             Acumulado na semana</p>
                     </div>
-                </div>
+                    <div class="flex items-end gap-2 h-40 mt-6">
+                        <div class="flex-1 h-[9%] bg-green-400/30 rounded-t-md"></div>
+                        <div class="flex-1 h-[21%] bg-green-400/40 rounded-t-md"></div>
+                        <div class="flex-1 h-[37%] bg-green-400/50 rounded-t-md"></div>
+                        <div class="flex-1 h-[51%] bg-green-400/50 rounded-t-md"></div>
+                        <div class="flex-1 h-[69%] bg-green-400/50 rounded-t-md"></div>
+                        <div class="flex-1 h-[86%] bg-green-400/50 rounded-t-md"></div>
+                        <div class="flex-1 h-full bg-green-400 rounded-t-md"></div>
+                    </div>
+                    <div class="grid grid-cols-7 gap-2 mt-2 text-xs text-slate-400 text-center">
+                        <span>Seg</span>
+                        <span>Ter</span>
+                        <span>Qua</span>
+                        <span>Qui</span>
+                        <span>Sex</span>
+                        <span>Sáb</span>
+                        <span>Dom</span>
+                    </div>
+               </div>
 
             </section>
         </main>
