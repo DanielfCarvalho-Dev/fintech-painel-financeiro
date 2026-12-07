@@ -21,7 +21,7 @@ A interface é responsiva: no celular, o menu lateral vira uma barra horizontal 
 - HTML5 semântico
 - CSS3
 - Tailwind CSS v4 (CLI)
-- Ícones: Lucide / Fonte awesome
+- Ícones: Lucide / Font Awesome
 
 ## Como abrir
 
